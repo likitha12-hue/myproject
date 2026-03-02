@@ -1,0 +1,5 @@
+=== Important Notes ===
+1. Always backup before changes
+2. Check logs daily
+3. Monitor disk usage
+TODO: Setup automated backups, configure log rotation
